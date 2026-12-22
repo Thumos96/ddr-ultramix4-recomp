@@ -1,0 +1,15 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Dance Dance Revolution Ultramix 4",
+  "wikidata": "Q5215103",
+  "system": "Xbox",
+  "type": "recomp",
+  "original": { "region": "USA" },
+  "project": "ddr-ultramix4-recomp",
+  "status": "playable",
+  "targets": ["Windows"],
+  "toolchain": "recompose",
+  "approach": "Static recompilation, built on the player's own PC from their own disc image",
+  "maintainers": [{ "name": "Thumos96", "link": "https://github.com/Thumos96" }],
+  "notes": "Needs the USA disc (title ID 4B4E0037). Source only: no builds are distributed. There is a Linux build script, but it is untested."
+}

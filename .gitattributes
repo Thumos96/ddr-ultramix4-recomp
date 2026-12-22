@@ -1,0 +1,8 @@
+# Shell scripts keep LF on every checkout, whatever core.autocrlf says, so
+# build-desktop.sh runs on Linux; the Windows batch file keeps CRLF.
+*.sh  text eol=lf
+*.cmd text eol=crlf
+
+# The patch to recompose (scripts/get_recompose.py) must reach git apply byte
+# for byte: never convert its line endings.
+*.patch -text
